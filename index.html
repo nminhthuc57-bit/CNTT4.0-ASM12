@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rèn luyện kỹ năng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Rèn luyện kỹ năng</h1>
+    <p>Mỗi ngày tiến bộ một chút – xây dựng thói quen tốt cho bản thân.</p>
+  </header>
+
+  <main class="container">
+    <section class="summary">
+      <div class="summary-top">
+        <strong>Tiến độ luyện tập hôm nay</strong>
+        <span id="progressText">0 / 5 kỹ năng hoàn thành</span>
+      </div>
+      <div class="progress-bg"><div class="progress" id="progressBar"></div></div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="icon">🧠</div>
+        <h2>1. Tư duy logic</h2>
+        <p>Luyện cách suy nghĩ có trình tự và tìm hướng giải quyết vấn đề.</p>
+        <label><input class="done" type="checkbox"> Hoàn thành</label>
+      </article>
+      <article class="card">
+        <div class="icon">🗣️</div>
+        <h2>2. Giao tiếp</h2>
+        <p>Tập trình bày ý kiến rõ ràng và lắng nghe người khác.</p>
+        <label><input class="done" type="checkbox"> Hoàn thành</label>
+      </article>
+      <article class="card">
+        <div class="icon">⏰</div>
+        <h2>3. Quản lý thời gian</h2>
+        <p>Lập danh sách việc cần làm và ưu tiên việc quan trọng trước.</p>
+        <label><input class="done" type="checkbox"> Hoàn thành</label>
+      </article>
+      <article class="card">
+        <div class="icon">💻</div>
+        <h2>4. Tin học</h2>
+        <p>Thực hành HTML, Word hoặc Excel để nâng cao kỹ năng sử dụng máy tính.</p>
+        <label><input class="done" type="checkbox"> Hoàn thành</label>
+      </article>
+      <article class="card">
+        <div class="icon">📚</div>
+        <h2>5. Tự học</h2>
+        <p>Dành ít nhất 20 phút đọc tài liệu hoặc học một kiến thức mới.</p>
+        <label><input class="done" type="checkbox"> Hoàn thành</label>
+      </article>
+    </section>
+
+    <section class="challenge">
+      <strong>🎯 Bài luyện tập hôm nay</strong>
+      <p>Hãy chọn một kỹ năng bạn muốn cải thiện nhất. Dành 15–20 phút thực hành,
+      sau đó đánh dấu vào ô “Hoàn thành” tương ứng. Cuối ngày, tự nhìn lại điều
+      bạn đã làm tốt và điều cần cải thiện.</p>
+    </section>
+
+    <button id="resetButton" type="button">Đặt lại tiến độ</button>
+  </main>
+
+  <footer>Trang thực hành cá nhân – Rèn luyện kỹ năng mỗi ngày</footer>
+  <script src="app.js"></script>
+</body>
+</html>
